@@ -1,0 +1,14 @@
+/* waybar-integration/style.css snippet */
+#custom-thermal {
+  min-width: 12px;
+  margin: 0 10px;
+  color: #eb7c22; /* Highlighting the power icon */
+}
+
+#custom-thermal.quiet {
+  color: #a3be8c; /* Optional: Green for quiet/eco mode */
+}
+
+#custom-thermal.turbo {
+  color: #bf616a; /* Optional: Red for high-performance mode */
+}

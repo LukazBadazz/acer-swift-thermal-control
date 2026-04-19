@@ -1,0 +1,14 @@
+/* waybar-integration/config.jsonc snippet */
+{
+  "modules-right": ["custom/thermal", "battery"],
+
+  "custom/thermal": {
+    "format": "{}",
+    "exec": "/usr/local/bin/thermal-control.sh get-json",
+    "on-click": "/usr/local/bin/thermal-control.sh set quiet",
+    "on-click-right": "/usr/local/bin/thermal-control.sh set turbo",
+    "return-type": "json",
+    "interval": 10,
+    "signal": 11
+  }
+}
