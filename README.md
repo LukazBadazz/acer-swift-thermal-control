@@ -40,3 +40,6 @@ See the `waybar-integration/` folder for copy-pasteable snippets.
 
 - **Click Action**: Opens your power selection menu.
 - **Icon**: Updates automatically to reflect the hardware's active thermal profile.
+
+## EDIT:
+Check out https://github.com/Bristance/acer-swift-thermal-control for some more options if the script isn't for you
